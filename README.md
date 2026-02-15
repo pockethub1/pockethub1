@@ -56,7 +56,7 @@ PocketHub — это сообщество и Telegram-канал, посвящё
 
 ---
 
-<h3 align="left">📊 Статистика канала и проектов</h3>
+<h3 align="left">📊 Статистика канала</h3>
 
   <div align="center">
     <a href="https://t.me/pmmphub" target="_blank">
